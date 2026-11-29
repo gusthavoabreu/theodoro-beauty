@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T00:28:33.554Z",
+  "geradoEm": "2026-11-29T08:28:33.691Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -78,16 +78,16 @@
     },
     {
       "mes": "2026-11",
-      "leads": 236,
+      "leads": 238,
       "porOrigem": {
-        "ads": 142,
+        "ads": 144,
         "insta": 92,
         "direto": 2
       },
-      "iaAtendeu": 209,
+      "iaAtendeu": 211,
       "passouParaEquipe": 30,
       "ondeEstao": {
-        "Sem card": 236
+        "Sem card": 238
       },
       "agendadas": 28,
       "canceladas": 20,
