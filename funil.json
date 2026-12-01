@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T22:28:34.099Z",
+  "geradoEm": "2026-12-01T11:28:34.260Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -78,20 +78,20 @@
     },
     {
       "mes": "2026-11",
-      "leads": 266,
+      "leads": 269,
       "porOrigem": {
-        "ads": 167,
+        "ads": 170,
         "insta": 97,
         "direto": 2
       },
-      "iaAtendeu": 236,
+      "iaAtendeu": 239,
       "passouParaEquipe": 31,
       "ondeEstao": {
-        "Sem card": 266
+        "Sem card": 269
       },
-      "agendadas": 31,
+      "agendadas": 33,
       "canceladas": 21,
-      "medianaDiasAteAvaliacao": 2.5,
+      "medianaDiasAteAvaliacao": 2.6,
       "compareceram": 16,
       "faltaram": 5,
       "fecharam": 4,
@@ -100,6 +100,31 @@
       "viraramClientes": 3,
       "jaEramClientes": 1,
       "receitaDasLeads": 7610
+    },
+    {
+      "mes": "2026-12",
+      "leads": 1,
+      "porOrigem": {
+        "ads": 1,
+        "insta": 0,
+        "direto": 0
+      },
+      "iaAtendeu": 1,
+      "passouParaEquipe": 0,
+      "ondeEstao": {
+        "Sem card": 1
+      },
+      "agendadas": 0,
+      "canceladas": 0,
+      "medianaDiasAteAvaliacao": null,
+      "compareceram": 0,
+      "faltaram": 0,
+      "fecharam": 0,
+      "naoFecharam": 0,
+      "custoIaUsd": 0,
+      "viraramClientes": 0,
+      "jaEramClientes": 0,
+      "receitaDasLeads": 0
     }
   ]
 }
