@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T11:28:34.260Z",
+  "geradoEm": "2026-12-02T10:28:34.625Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -9,7 +9,7 @@
         "insta": 54,
         "direto": 0
       },
-      "iaAtendeu": 171,
+      "iaAtendeu": 172,
       "passouParaEquipe": 53,
       "ondeEstao": {
         "Sem card": 168
@@ -28,16 +28,16 @@
     },
     {
       "mes": "2026-09",
-      "leads": 415,
+      "leads": 416,
       "porOrigem": {
-        "ads": 283,
+        "ads": 284,
         "insta": 127,
         "direto": 4
       },
-      "iaAtendeu": 344,
-      "passouParaEquipe": 65,
+      "iaAtendeu": 345,
+      "passouParaEquipe": 64,
       "ondeEstao": {
-        "Sem card": 415
+        "Sem card": 416
       },
       "agendadas": 60,
       "canceladas": 0,
@@ -59,8 +59,8 @@
         "insta": 116,
         "direto": 1
       },
-      "iaAtendeu": 256,
-      "passouParaEquipe": 35,
+      "iaAtendeu": 255,
+      "passouParaEquipe": 36,
       "ondeEstao": {
         "Sem card": 288
       },
@@ -84,14 +84,14 @@
         "insta": 97,
         "direto": 2
       },
-      "iaAtendeu": 239,
-      "passouParaEquipe": 31,
+      "iaAtendeu": 238,
+      "passouParaEquipe": 32,
       "ondeEstao": {
         "Sem card": 269
       },
-      "agendadas": 33,
+      "agendadas": 32,
       "canceladas": 21,
-      "medianaDiasAteAvaliacao": 2.6,
+      "medianaDiasAteAvaliacao": 2.7,
       "compareceram": 16,
       "faltaram": 5,
       "fecharam": 4,
@@ -103,25 +103,25 @@
     },
     {
       "mes": "2026-12",
-      "leads": 1,
+      "leads": 13,
       "porOrigem": {
-        "ads": 1,
-        "insta": 0,
+        "ads": 7,
+        "insta": 6,
         "direto": 0
       },
-      "iaAtendeu": 1,
-      "passouParaEquipe": 0,
+      "iaAtendeu": 12,
+      "passouParaEquipe": 3,
       "ondeEstao": {
-        "Sem card": 1
+        "Sem card": 13
       },
-      "agendadas": 0,
-      "canceladas": 0,
-      "medianaDiasAteAvaliacao": null,
+      "agendadas": 4,
+      "canceladas": 1,
+      "medianaDiasAteAvaliacao": 14,
       "compareceram": 0,
       "faltaram": 0,
       "fecharam": 0,
-      "naoFecharam": 0,
-      "custoIaUsd": 0,
+      "naoFecharam": 1,
+      "custoIaUsd": 0.52,
       "viraramClientes": 0,
       "jaEramClientes": 0,
       "receitaDasLeads": 0
