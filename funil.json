@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T10:28:34.625Z",
+  "geradoEm": "2026-12-03T12:28:34.856Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -9,7 +9,7 @@
         "insta": 54,
         "direto": 0
       },
-      "iaAtendeu": 172,
+      "iaAtendeu": 169,
       "passouParaEquipe": 53,
       "ondeEstao": {
         "Sem card": 168
@@ -28,16 +28,16 @@
     },
     {
       "mes": "2026-09",
-      "leads": 416,
+      "leads": 415,
       "porOrigem": {
-        "ads": 284,
+        "ads": 283,
         "insta": 127,
         "direto": 4
       },
-      "iaAtendeu": 345,
+      "iaAtendeu": 344,
       "passouParaEquipe": 64,
       "ondeEstao": {
-        "Sem card": 416
+        "Sem card": 415
       },
       "agendadas": 60,
       "canceladas": 0,
@@ -84,14 +84,14 @@
         "insta": 97,
         "direto": 2
       },
-      "iaAtendeu": 238,
+      "iaAtendeu": 236,
       "passouParaEquipe": 32,
       "ondeEstao": {
         "Sem card": 269
       },
-      "agendadas": 32,
-      "canceladas": 21,
-      "medianaDiasAteAvaliacao": 2.7,
+      "agendadas": 29,
+      "canceladas": 20,
+      "medianaDiasAteAvaliacao": 2.5,
       "compareceram": 16,
       "faltaram": 5,
       "fecharam": 4,
@@ -103,25 +103,25 @@
     },
     {
       "mes": "2026-12",
-      "leads": 13,
+      "leads": 32,
       "porOrigem": {
-        "ads": 7,
-        "insta": 6,
+        "ads": 24,
+        "insta": 8,
         "direto": 0
       },
-      "iaAtendeu": 12,
-      "passouParaEquipe": 3,
+      "iaAtendeu": 28,
+      "passouParaEquipe": 5,
       "ondeEstao": {
-        "Sem card": 13
+        "Sem card": 32
       },
-      "agendadas": 4,
-      "canceladas": 1,
-      "medianaDiasAteAvaliacao": 14,
+      "agendadas": 7,
+      "canceladas": 4,
+      "medianaDiasAteAvaliacao": 5.9,
       "compareceram": 0,
-      "faltaram": 0,
+      "faltaram": 1,
       "fecharam": 0,
-      "naoFecharam": 1,
-      "custoIaUsd": 0.52,
+      "naoFecharam": 2,
+      "custoIaUsd": 1.74,
       "viraramClientes": 0,
       "jaEramClientes": 0,
       "receitaDasLeads": 0
