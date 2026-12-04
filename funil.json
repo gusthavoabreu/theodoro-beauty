@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T08:28:35.105Z",
+  "geradoEm": "2026-12-04T17:28:35.195Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -90,7 +90,7 @@
         "Sem card": 269
       },
       "agendadas": 29,
-      "canceladas": 20,
+      "canceladas": 18,
       "medianaDiasAteAvaliacao": 2.5,
       "compareceram": 16,
       "faltaram": 5,
@@ -103,25 +103,25 @@
     },
     {
       "mes": "2026-12",
-      "leads": 45,
+      "leads": 47,
       "porOrigem": {
-        "ads": 30,
+        "ads": 32,
         "insta": 15,
         "direto": 0
       },
-      "iaAtendeu": 33,
-      "passouParaEquipe": 6,
+      "iaAtendeu": 35,
+      "passouParaEquipe": 7,
       "ondeEstao": {
-        "Sem card": 45
+        "Sem card": 47
       },
-      "agendadas": 14,
+      "agendadas": 15,
       "canceladas": 4,
       "medianaDiasAteAvaliacao": 5.9,
       "compareceram": 0,
       "faltaram": 1,
       "fecharam": 0,
       "naoFecharam": 3,
-      "custoIaUsd": 3.14,
+      "custoIaUsd": 3.65,
       "viraramClientes": 0,
       "jaEramClientes": 0,
       "receitaDasLeads": 0
