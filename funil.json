@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T08:28:35.370Z",
+  "geradoEm": "2026-12-05T17:28:35.498Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -84,13 +84,13 @@
         "insta": 97,
         "direto": 2
       },
-      "iaAtendeu": 234,
+      "iaAtendeu": 233,
       "passouParaEquipe": 32,
       "ondeEstao": {
         "Sem card": 269
       },
       "agendadas": 29,
-      "canceladas": 18,
+      "canceladas": 16,
       "medianaDiasAteAvaliacao": 2.5,
       "compareceram": 16,
       "faltaram": 5,
@@ -103,25 +103,25 @@
     },
     {
       "mes": "2026-12",
-      "leads": 60,
+      "leads": 72,
       "porOrigem": {
-        "ads": 40,
-        "insta": 20,
+        "ads": 46,
+        "insta": 26,
         "direto": 0
       },
-      "iaAtendeu": 45,
-      "passouParaEquipe": 8,
+      "iaAtendeu": 52,
+      "passouParaEquipe": 10,
       "ondeEstao": {
-        "Sem card": 60
+        "Sem card": 72
       },
-      "agendadas": 18,
+      "agendadas": 20,
       "canceladas": 5,
       "medianaDiasAteAvaliacao": 5.9,
       "compareceram": 0,
       "faltaram": 2,
       "fecharam": 0,
       "naoFecharam": 4,
-      "custoIaUsd": 4.82,
+      "custoIaUsd": 5.79,
       "viraramClientes": 0,
       "jaEramClientes": 1,
       "receitaDasLeads": 0
