@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T00:28:35.243Z",
+  "geradoEm": "2026-12-05T08:28:35.370Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -103,16 +103,16 @@
     },
     {
       "mes": "2026-12",
-      "leads": 58,
+      "leads": 60,
       "porOrigem": {
-        "ads": 38,
+        "ads": 40,
         "insta": 20,
         "direto": 0
       },
-      "iaAtendeu": 43,
+      "iaAtendeu": 45,
       "passouParaEquipe": 8,
       "ondeEstao": {
-        "Sem card": 58
+        "Sem card": 60
       },
       "agendadas": 18,
       "canceladas": 5,
@@ -121,7 +121,7 @@
       "faltaram": 2,
       "fecharam": 0,
       "naoFecharam": 4,
-      "custoIaUsd": 4.75,
+      "custoIaUsd": 4.82,
       "viraramClientes": 0,
       "jaEramClientes": 1,
       "receitaDasLeads": 0
