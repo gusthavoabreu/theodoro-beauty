@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T05:19:44.142Z",
+  "geradoEm": "2026-12-09T20:31:35.356Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -9,7 +9,7 @@
         "insta": 54,
         "direto": 0
       },
-      "iaAtendeu": 170,
+      "iaAtendeu": 169,
       "passouParaEquipe": 52,
       "ondeEstao": {
         "Qualificação": 35,
@@ -73,7 +73,7 @@
         "insta": 116,
         "direto": 1
       },
-      "iaAtendeu": 253,
+      "iaAtendeu": 251,
       "passouParaEquipe": 37,
       "ondeEstao": {
         "Nutrir": 164,
@@ -104,7 +104,7 @@
         "insta": 97,
         "direto": 2
       },
-      "iaAtendeu": 228,
+      "iaAtendeu": 225,
       "passouParaEquipe": 33,
       "ondeEstao": {
         "Novo lead": 58,
@@ -118,7 +118,7 @@
         "Nutrir": 70
       },
       "agendadas": 27,
-      "canceladas": 14,
+      "canceladas": 12,
       "medianaDiasAteAvaliacao": 2.4,
       "compareceram": 16,
       "faltaram": 3,
@@ -131,33 +131,33 @@
     },
     {
       "mes": "2026-12",
-      "leads": 131,
+      "leads": 147,
       "porOrigem": {
-        "ads": 92,
-        "insta": 38,
+        "ads": 101,
+        "insta": 45,
         "direto": 1
       },
-      "iaAtendeu": 86,
-      "passouParaEquipe": 15,
+      "iaAtendeu": 95,
+      "passouParaEquipe": 16,
       "ondeEstao": {
-        "Novo lead": 94,
-        "Qualificação": 11,
-        "Primeiro contato": 10,
-        "Avaliação agendada": 11,
+        "Primeiro contato": 11,
+        "Avaliação agendada": 15,
+        "Novo lead": 100,
+        "Qualificação": 16,
         "Perdido": 2,
         "Sem card": 1,
         "Recuperação de vendas": 2
       },
-      "agendadas": 22,
-      "canceladas": 10,
-      "medianaDiasAteAvaliacao": 5.2,
+      "agendadas": 27,
+      "canceladas": 11,
+      "medianaDiasAteAvaliacao": 4.9,
       "compareceram": 0,
       "faltaram": 2,
       "fecharam": 0,
       "naoFecharam": 4,
-      "custoIaUsd": 10.11,
+      "custoIaUsd": 11.73,
       "viraramClientes": 0,
-      "jaEramClientes": 2,
+      "jaEramClientes": 3,
       "receitaDasLeads": 0
     }
   ]
