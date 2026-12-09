@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T20:21:43.990Z",
+  "geradoEm": "2026-12-09T05:19:44.142Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -41,7 +41,7 @@
         "insta": 127,
         "direto": 4
       },
-      "iaAtendeu": 343,
+      "iaAtendeu": 342,
       "passouParaEquipe": 64,
       "ondeEstao": {
         "Nutrir": 272,
@@ -105,16 +105,16 @@
         "direto": 2
       },
       "iaAtendeu": 228,
-      "passouParaEquipe": 32,
+      "passouParaEquipe": 33,
       "ondeEstao": {
-        "Novo lead": 66,
+        "Novo lead": 58,
         "Qualificação": 35,
         "Recuperação de vendas": 5,
         "Avaliação agendada": 6,
+        "Sem card": 51,
         "Perdido": 11,
-        "Sem card": 42,
         "Em tratamento": 4,
-        "Primeiro contato": 30,
+        "Primeiro contato": 29,
         "Nutrir": 70
       },
       "agendadas": 27,
@@ -131,31 +131,31 @@
     },
     {
       "mes": "2026-12",
-      "leads": 122,
+      "leads": 131,
       "porOrigem": {
-        "ads": 85,
-        "insta": 36,
+        "ads": 92,
+        "insta": 38,
         "direto": 1
       },
-      "iaAtendeu": 77,
+      "iaAtendeu": 86,
       "passouParaEquipe": 15,
       "ondeEstao": {
+        "Novo lead": 94,
+        "Qualificação": 11,
+        "Primeiro contato": 10,
         "Avaliação agendada": 11,
-        "Primeiro contato": 8,
-        "Novo lead": 90,
-        "Qualificação": 8,
         "Perdido": 2,
         "Sem card": 1,
         "Recuperação de vendas": 2
       },
-      "agendadas": 23,
-      "canceladas": 9,
+      "agendadas": 22,
+      "canceladas": 10,
       "medianaDiasAteAvaliacao": 5.2,
       "compareceram": 0,
       "faltaram": 2,
       "fecharam": 0,
       "naoFecharam": 4,
-      "custoIaUsd": 9.63,
+      "custoIaUsd": 10.11,
       "viraramClientes": 0,
       "jaEramClientes": 2,
       "receitaDasLeads": 0
