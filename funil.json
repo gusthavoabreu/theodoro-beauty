@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T20:49:44.802Z",
+  "geradoEm": "2026-12-12T10:49:44.995Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -44,13 +44,13 @@
       "iaAtendeu": 339,
       "passouParaEquipe": 64,
       "ondeEstao": {
-        "Nutrir": 274,
+        "Nutrir": 275,
         "Primeiro contato": 23,
         "Novo lead": 23,
         "Perdido": 33,
         "Em tratamento": 10,
         "Recuperação de vendas": 16,
-        "Qualificação": 32,
+        "Qualificação": 31,
         "Cliente avulso": 4
       },
       "agendadas": 60,
@@ -76,10 +76,10 @@
       "iaAtendeu": 251,
       "passouParaEquipe": 37,
       "ondeEstao": {
-        "Nutrir": 166,
+        "Nutrir": 172,
         "Perdido": 32,
-        "Novo lead": 18,
-        "Qualificação": 24,
+        "Novo lead": 17,
+        "Qualificação": 19,
         "Recuperação de vendas": 19,
         "Primeiro contato": 21,
         "Em tratamento": 8
@@ -107,15 +107,15 @@
       "iaAtendeu": 223,
       "passouParaEquipe": 33,
       "ondeEstao": {
-        "Sem card": 83,
-        "Novo lead": 34,
-        "Qualificação": 34,
+        "Sem card": 98,
+        "Novo lead": 32,
+        "Qualificação": 33,
         "Recuperação de vendas": 5,
         "Avaliação agendada": 7,
         "Perdido": 11,
         "Em tratamento": 4,
-        "Primeiro contato": 25,
-        "Nutrir": 66
+        "Primeiro contato": 20,
+        "Nutrir": 59
       },
       "agendadas": 27,
       "canceladas": 9,
@@ -131,32 +131,32 @@
     },
     {
       "mes": "2026-12",
-      "leads": 173,
+      "leads": 179,
       "porOrigem": {
-        "ads": 113,
-        "insta": 58,
+        "ads": 118,
+        "insta": 59,
         "direto": 2
       },
-      "iaAtendeu": 110,
+      "iaAtendeu": 117,
       "passouParaEquipe": 25,
       "ondeEstao": {
+        "Novo lead": 107,
+        "Avaliação agendada": 15,
         "Primeiro contato": 21,
-        "Novo lead": 106,
         "Qualificação": 24,
-        "Avaliação agendada": 13,
         "Recuperação de vendas": 3,
         "Em tratamento": 3,
         "Perdido": 2,
-        "Sem card": 1
+        "Sem card": 4
       },
-      "agendadas": 35,
+      "agendadas": 38,
       "canceladas": 13,
-      "medianaDiasAteAvaliacao": 5.2,
+      "medianaDiasAteAvaliacao": 5.7,
       "compareceram": 4,
       "faltaram": 3,
       "fecharam": 3,
       "naoFecharam": 5,
-      "custoIaUsd": 13.82,
+      "custoIaUsd": 14.34,
       "viraramClientes": 0,
       "jaEramClientes": 3,
       "receitaDasLeads": 0
