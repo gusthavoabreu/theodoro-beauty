@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-13T16:49:45.464Z",
+  "geradoEm": "2026-12-14T07:49:45.704Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -44,13 +44,13 @@
       "iaAtendeu": 339,
       "passouParaEquipe": 64,
       "ondeEstao": {
-        "Nutrir": 275,
+        "Nutrir": 276,
         "Primeiro contato": 22,
         "Novo lead": 23,
         "Perdido": 33,
         "Em tratamento": 10,
         "Recuperação de vendas": 16,
-        "Qualificação": 32,
+        "Qualificação": 31,
         "Cliente avulso": 4
       },
       "agendadas": 60,
@@ -76,10 +76,10 @@
       "iaAtendeu": 251,
       "passouParaEquipe": 37,
       "ondeEstao": {
-        "Nutrir": 175,
+        "Nutrir": 176,
         "Perdido": 32,
         "Novo lead": 17,
-        "Qualificação": 17,
+        "Qualificação": 16,
         "Recuperação de vendas": 19,
         "Primeiro contato": 20,
         "Em tratamento": 8
@@ -107,15 +107,15 @@
       "iaAtendeu": 223,
       "passouParaEquipe": 33,
       "ondeEstao": {
-        "Sem card": 105,
+        "Sem card": 108,
         "Novo lead": 30,
-        "Qualificação": 33,
+        "Qualificação": 32,
         "Recuperação de vendas": 5,
         "Avaliação agendada": 7,
         "Perdido": 11,
         "Em tratamento": 4,
-        "Primeiro contato": 17,
-        "Nutrir": 57
+        "Primeiro contato": 16,
+        "Nutrir": 56
       },
       "agendadas": 26,
       "canceladas": 9,
@@ -131,23 +131,23 @@
     },
     {
       "mes": "2026-12",
-      "leads": 199,
+      "leads": 211,
       "porOrigem": {
-        "ads": 133,
-        "insta": 64,
+        "ads": 140,
+        "insta": 69,
         "direto": 2
       },
-      "iaAtendeu": 136,
-      "passouParaEquipe": 25,
+      "iaAtendeu": 148,
+      "passouParaEquipe": 27,
       "ondeEstao": {
-        "Primeiro contato": 24,
+        "Novo lead": 107,
+        "Primeiro contato": 25,
+        "Qualificação": 31,
         "Avaliação agendada": 19,
-        "Novo lead": 105,
-        "Qualificação": 28,
         "Recuperação de vendas": 3,
         "Em tratamento": 3,
-        "Sem card": 15,
-        "Perdido": 2
+        "Sem card": 20,
+        "Perdido": 3
       },
       "agendadas": 44,
       "canceladas": 15,
@@ -156,7 +156,7 @@
       "faltaram": 2,
       "fecharam": 3,
       "naoFecharam": 5,
-      "custoIaUsd": 15.67,
+      "custoIaUsd": 16.46,
       "viraramClientes": 0,
       "jaEramClientes": 3,
       "receitaDasLeads": 0
