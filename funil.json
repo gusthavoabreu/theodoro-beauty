@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T07:49:45.704Z",
+  "geradoEm": "2026-12-15T04:49:45.964Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -41,7 +41,7 @@
         "insta": 127,
         "direto": 4
       },
-      "iaAtendeu": 339,
+      "iaAtendeu": 338,
       "passouParaEquipe": 64,
       "ondeEstao": {
         "Nutrir": 276,
@@ -76,10 +76,10 @@
       "iaAtendeu": 251,
       "passouParaEquipe": 37,
       "ondeEstao": {
-        "Nutrir": 176,
+        "Nutrir": 177,
         "Perdido": 32,
         "Novo lead": 17,
-        "Qualificação": 16,
+        "Qualificação": 15,
         "Recuperação de vendas": 19,
         "Primeiro contato": 20,
         "Em tratamento": 8
@@ -107,15 +107,15 @@
       "iaAtendeu": 223,
       "passouParaEquipe": 33,
       "ondeEstao": {
-        "Sem card": 108,
+        "Sem card": 111,
         "Novo lead": 30,
-        "Qualificação": 32,
+        "Qualificação": 30,
         "Recuperação de vendas": 5,
         "Avaliação agendada": 7,
         "Perdido": 11,
         "Em tratamento": 4,
         "Primeiro contato": 16,
-        "Nutrir": 56
+        "Nutrir": 55
       },
       "agendadas": 26,
       "canceladas": 9,
@@ -131,32 +131,32 @@
     },
     {
       "mes": "2026-12",
-      "leads": 211,
+      "leads": 228,
       "porOrigem": {
-        "ads": 140,
-        "insta": 69,
+        "ads": 154,
+        "insta": 72,
         "direto": 2
       },
-      "iaAtendeu": 148,
+      "iaAtendeu": 165,
       "passouParaEquipe": 27,
       "ondeEstao": {
-        "Novo lead": 107,
-        "Primeiro contato": 25,
-        "Qualificação": 31,
-        "Avaliação agendada": 19,
+        "Novo lead": 108,
+        "Primeiro contato": 32,
+        "Avaliação agendada": 21,
+        "Qualificação": 34,
+        "Perdido": 5,
         "Recuperação de vendas": 3,
         "Em tratamento": 3,
-        "Sem card": 20,
-        "Perdido": 3
+        "Sem card": 22
       },
-      "agendadas": 44,
-      "canceladas": 15,
+      "agendadas": 45,
+      "canceladas": 20,
       "medianaDiasAteAvaliacao": 5.2,
       "compareceram": 4,
       "faltaram": 2,
       "fecharam": 3,
       "naoFecharam": 5,
-      "custoIaUsd": 16.46,
+      "custoIaUsd": 18.18,
       "viraramClientes": 0,
       "jaEramClientes": 3,
       "receitaDasLeads": 0
