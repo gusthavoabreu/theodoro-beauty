@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T01:49:46.458Z",
+  "geradoEm": "2026-12-17T08:49:46.546Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -131,16 +131,16 @@
     },
     {
       "mes": "2026-12",
-      "leads": 258,
+      "leads": 260,
       "porOrigem": {
         "ads": 176,
-        "insta": 80,
+        "insta": 82,
         "direto": 2
       },
-      "iaAtendeu": 179,
+      "iaAtendeu": 181,
       "passouParaEquipe": 30,
       "ondeEstao": {
-        "Novo lead": 111,
+        "Novo lead": 113,
         "Primeiro contato": 46,
         "Qualificação": 43,
         "Avaliação agendada": 22,
