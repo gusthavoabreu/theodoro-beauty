@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T23:49:46.718Z",
+  "geradoEm": "2026-12-18T05:49:46.808Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -44,13 +44,13 @@
       "iaAtendeu": 338,
       "passouParaEquipe": 64,
       "ondeEstao": {
-        "Nutrir": 276,
+        "Nutrir": 277,
         "Primeiro contato": 22,
         "Novo lead": 23,
         "Perdido": 33,
         "Em tratamento": 10,
         "Recuperação de vendas": 16,
-        "Qualificação": 31,
+        "Qualificação": 30,
         "Cliente avulso": 4
       },
       "agendadas": 60,
@@ -107,15 +107,15 @@
       "iaAtendeu": 221,
       "passouParaEquipe": 33,
       "ondeEstao": {
-        "Sem card": 111,
+        "Sem card": 115,
         "Novo lead": 30,
-        "Qualificação": 29,
+        "Qualificação": 26,
         "Recuperação de vendas": 5,
         "Avaliação agendada": 6,
         "Perdido": 11,
         "Em tratamento": 4,
         "Primeiro contato": 16,
-        "Nutrir": 57
+        "Nutrir": 56
       },
       "agendadas": 26,
       "canceladas": 8,
@@ -131,32 +131,32 @@
     },
     {
       "mes": "2026-12",
-      "leads": 276,
+      "leads": 277,
       "porOrigem": {
-        "ads": 189,
+        "ads": 190,
         "insta": 85,
         "direto": 2
       },
-      "iaAtendeu": 188,
+      "iaAtendeu": 190,
       "passouParaEquipe": 36,
       "ondeEstao": {
-        "Novo lead": 115,
-        "Primeiro contato": 53,
-        "Avaliação agendada": 22,
+        "Novo lead": 116,
+        "Primeiro contato": 51,
+        "Avaliação agendada": 21,
         "Qualificação": 47,
-        "Sem card": 28,
+        "Sem card": 30,
         "Perdido": 5,
-        "Recuperação de vendas": 3,
+        "Recuperação de vendas": 4,
         "Em tratamento": 3
       },
       "agendadas": 47,
       "canceladas": 30,
       "medianaDiasAteAvaliacao": 5.2,
-      "compareceram": 4,
+      "compareceram": 6,
       "faltaram": 3,
       "fecharam": 3,
-      "naoFecharam": 5,
-      "custoIaUsd": 22.46,
+      "naoFecharam": 7,
+      "custoIaUsd": 22.59,
       "viraramClientes": 0,
       "jaEramClientes": 3,
       "receitaDasLeads": 0
