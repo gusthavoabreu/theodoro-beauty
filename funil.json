@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T05:49:46.808Z",
+  "geradoEm": "2026-12-18T13:49:46.930Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -131,32 +131,32 @@
     },
     {
       "mes": "2026-12",
-      "leads": 277,
+      "leads": 279,
       "porOrigem": {
-        "ads": 190,
-        "insta": 85,
+        "ads": 191,
+        "insta": 86,
         "direto": 2
       },
-      "iaAtendeu": 190,
+      "iaAtendeu": 191,
       "passouParaEquipe": 36,
       "ondeEstao": {
-        "Novo lead": 116,
-        "Primeiro contato": 51,
         "Avaliação agendada": 21,
-        "Qualificação": 47,
+        "Primeiro contato": 53,
+        "Novo lead": 114,
+        "Qualificação": 49,
         "Sem card": 30,
         "Perdido": 5,
         "Recuperação de vendas": 4,
         "Em tratamento": 3
       },
-      "agendadas": 47,
+      "agendadas": 49,
       "canceladas": 30,
       "medianaDiasAteAvaliacao": 5.2,
       "compareceram": 6,
       "faltaram": 3,
       "fecharam": 3,
       "naoFecharam": 7,
-      "custoIaUsd": 22.59,
+      "custoIaUsd": 22.99,
       "viraramClientes": 0,
       "jaEramClientes": 3,
       "receitaDasLeads": 0
