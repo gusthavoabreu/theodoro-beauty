@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T18:49:46.997Z",
+  "geradoEm": "2026-12-18T21:49:47.070Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -118,7 +118,7 @@
         "Nutrir": 56
       },
       "agendadas": 26,
-      "canceladas": 8,
+      "canceladas": 6,
       "medianaDiasAteAvaliacao": 2.4,
       "compareceram": 16,
       "faltaram": 3,
@@ -131,16 +131,16 @@
     },
     {
       "mes": "2026-12",
-      "leads": 281,
+      "leads": 282,
       "porOrigem": {
         "ads": 193,
-        "insta": 86,
+        "insta": 87,
         "direto": 2
       },
-      "iaAtendeu": 192,
+      "iaAtendeu": 193,
       "passouParaEquipe": 37,
       "ondeEstao": {
-        "Qualificação": 50,
+        "Qualificação": 51,
         "Perdido": 6,
         "Avaliação agendada": 19,
         "Primeiro contato": 53,
@@ -156,7 +156,7 @@
       "faltaram": 2,
       "fecharam": 4,
       "naoFecharam": 7,
-      "custoIaUsd": 23.21,
+      "custoIaUsd": 23.26,
       "viraramClientes": 0,
       "jaEramClientes": 3,
       "receitaDasLeads": 0
