@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T18:49:47.912Z",
+  "geradoEm": "2026-12-22T00:49:48.004Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -44,13 +44,13 @@
       "iaAtendeu": 338,
       "passouParaEquipe": 64,
       "ondeEstao": {
-        "Nutrir": 279,
+        "Nutrir": 280,
         "Primeiro contato": 22,
         "Novo lead": 23,
         "Perdido": 33,
         "Em tratamento": 10,
         "Recuperação de vendas": 16,
-        "Qualificação": 28,
+        "Qualificação": 27,
         "Cliente avulso": 4
       },
       "agendadas": 60,
@@ -77,9 +77,9 @@
       "passouParaEquipe": 37,
       "ondeEstao": {
         "Nutrir": 177,
-        "Perdido": 32,
+        "Perdido": 33,
         "Novo lead": 17,
-        "Qualificação": 13,
+        "Qualificação": 12,
         "Recuperação de vendas": 19,
         "Primeiro contato": 22,
         "Em tratamento": 8,
@@ -108,13 +108,13 @@
       "iaAtendeu": 219,
       "passouParaEquipe": 33,
       "ondeEstao": {
-        "Sem card": 122,
+        "Sem card": 123,
         "Novo lead": 30,
-        "Qualificação": 25,
-        "Recuperação de vendas": 5,
+        "Qualificação": 24,
+        "Recuperação de vendas": 6,
         "Avaliação agendada": 6,
         "Perdido": 11,
-        "Em tratamento": 4,
+        "Em tratamento": 3,
         "Primeiro contato": 16,
         "Nutrir": 50
       },
@@ -138,17 +138,17 @@
         "insta": 94,
         "direto": 2
       },
-      "iaAtendeu": 217,
+      "iaAtendeu": 216,
       "passouParaEquipe": 39,
       "ondeEstao": {
-        "Qualificação": 57,
-        "Novo lead": 120,
-        "Avaliação agendada": 24,
-        "Primeiro contato": 55,
+        "Qualificação": 58,
+        "Novo lead": 115,
+        "Avaliação agendada": 23,
+        "Primeiro contato": 51,
         "Perdido": 6,
-        "Sem card": 44,
+        "Sem card": 52,
         "Em tratamento": 4,
-        "Recuperação de vendas": 4
+        "Recuperação de vendas": 5
       },
       "agendadas": 57,
       "canceladas": 32,
@@ -157,7 +157,7 @@
       "faltaram": 2,
       "fecharam": 4,
       "naoFecharam": 7,
-      "custoIaUsd": 26.33,
+      "custoIaUsd": 26.51,
       "viraramClientes": 7,
       "jaEramClientes": 3,
       "receitaDasLeads": 23258.36
