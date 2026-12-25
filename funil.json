@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T02:24:40.607Z",
+  "geradoEm": "2026-12-25T10:24:40.694Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -157,7 +157,7 @@
       "faltaram": 3,
       "fecharam": 5,
       "naoFecharam": 11,
-      "custoIaUsd": 27.46,
+      "custoIaUsd": 27.5,
       "viraramClientes": 9,
       "jaEramClientes": 3,
       "receitaDasLeads": 28748.36
