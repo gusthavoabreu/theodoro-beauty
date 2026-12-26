@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T22:24:40.867Z",
+  "geradoEm": "2026-12-26T02:24:40.938Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -141,13 +141,13 @@
       "iaAtendeu": 214,
       "passouParaEquipe": 42,
       "ondeEstao": {
-        "Primeiro contato": 41,
+        "Primeiro contato": 39,
         "Novo lead": 107,
         "Qualificação": 59,
         "Recuperação de vendas": 9,
         "Avaliação agendada": 17,
         "Perdido": 9,
-        "Sem card": 69,
+        "Sem card": 71,
         "Em tratamento": 5
       },
       "agendadas": 59,
