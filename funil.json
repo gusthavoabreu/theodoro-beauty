@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-26T02:24:40.938Z",
+  "geradoEm": "2026-12-26T15:24:41.093Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -119,7 +119,7 @@
         "Nutrir": 47
       },
       "agendadas": 26,
-      "canceladas": 4,
+      "canceladas": 3,
       "medianaDiasAteAvaliacao": 2.4,
       "compareceram": 16,
       "faltaram": 3,
