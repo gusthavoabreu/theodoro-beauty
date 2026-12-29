@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T17:24:41.752Z",
+  "geradoEm": "2026-12-29T01:24:41.929Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -76,11 +76,11 @@
       "iaAtendeu": 249,
       "passouParaEquipe": 37,
       "ondeEstao": {
-        "Nutrir": 181,
+        "Nutrir": 182,
         "Perdido": 32,
         "Novo lead": 17,
         "Recuperação de vendas": 18,
-        "Qualificação": 11,
+        "Qualificação": 10,
         "Primeiro contato": 19,
         "Em tratamento": 8,
         "Cliente avulso": 1
@@ -108,7 +108,7 @@
       "iaAtendeu": 219,
       "passouParaEquipe": 33,
       "ondeEstao": {
-        "Sem card": 133,
+        "Sem card": 134,
         "Novo lead": 29,
         "Qualificação": 22,
         "Recuperação de vendas": 7,
@@ -116,7 +116,7 @@
         "Perdido": 11,
         "Em tratamento": 3,
         "Primeiro contato": 16,
-        "Nutrir": 43
+        "Nutrir": 42
       },
       "agendadas": 26,
       "canceladas": 1,
@@ -141,13 +141,13 @@
       "iaAtendeu": 214,
       "passouParaEquipe": 45,
       "ondeEstao": {
-        "Novo lead": 98,
+        "Novo lead": 96,
         "Qualificação": 61,
-        "Primeiro contato": 35,
+        "Primeiro contato": 30,
         "Recuperação de vendas": 9,
         "Avaliação agendada": 16,
-        "Perdido": 9,
-        "Sem card": 85,
+        "Perdido": 10,
+        "Sem card": 91,
         "Em tratamento": 5
       },
       "agendadas": 58,
@@ -157,7 +157,7 @@
       "faltaram": 2,
       "fecharam": 5,
       "naoFecharam": 11,
-      "custoIaUsd": 27.92,
+      "custoIaUsd": 27.98,
       "viraramClientes": 9,
       "jaEramClientes": 4,
       "receitaDasLeads": 28748.36
