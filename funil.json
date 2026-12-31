@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T02:24:42.578Z",
+  "geradoEm": "2026-12-31T18:24:42.806Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -143,21 +143,21 @@
       "ondeEstao": {
         "Primeiro contato": 29,
         "Novo lead": 89,
-        "Qualificação": 63,
+        "Avaliação agendada": 13,
+        "Qualificação": 62,
         "Recuperação de vendas": 10,
-        "Avaliação agendada": 12,
         "Sem card": 101,
         "Perdido": 10,
         "Em tratamento": 7
       },
-      "agendadas": 59,
+      "agendadas": 60,
       "canceladas": 34,
-      "medianaDiasAteAvaliacao": 5.4,
+      "medianaDiasAteAvaliacao": 5.7,
       "compareceram": 15,
       "faltaram": 2,
       "fecharam": 7,
       "naoFecharam": 12,
-      "custoIaUsd": 28.67,
+      "custoIaUsd": 28.72,
       "viraramClientes": 10,
       "jaEramClientes": 4,
       "receitaDasLeads": 36308.36
