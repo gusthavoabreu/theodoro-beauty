@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T07:24:43.012Z",
+  "geradoEm": "2027-01-01T16:24:43.168Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -151,7 +151,7 @@
         "Em tratamento": 7
       },
       "agendadas": 60,
-      "canceladas": 34,
+      "canceladas": 33,
       "medianaDiasAteAvaliacao": 5.7,
       "compareceram": 15,
       "faltaram": 2,
