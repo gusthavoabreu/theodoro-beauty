@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T00:24:42.906Z",
+  "geradoEm": "2027-01-01T07:24:43.012Z",
   "meses": [
     {
       "mes": "2026-08",
@@ -161,6 +161,29 @@
       "viraramClientes": 10,
       "jaEramClientes": 4,
       "receitaDasLeads": 36308.36
+    },
+    {
+      "mes": "2027-01",
+      "leads": 0,
+      "porOrigem": {
+        "ads": 0,
+        "insta": 0,
+        "direto": 0
+      },
+      "iaAtendeu": 0,
+      "passouParaEquipe": 0,
+      "ondeEstao": {},
+      "agendadas": 0,
+      "canceladas": 0,
+      "medianaDiasAteAvaliacao": null,
+      "compareceram": 0,
+      "faltaram": 0,
+      "fecharam": 0,
+      "naoFecharam": 0,
+      "custoIaUsd": 0,
+      "viraramClientes": 0,
+      "jaEramClientes": 0,
+      "receitaDasLeads": 0
     }
   ]
 }
